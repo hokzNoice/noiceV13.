@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "dev.nc.cosmetics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CapeMixin",
+    "SkyMixin",
+    "TurnMixin",
+    "CameraMixin",
+    "InputMixin",
+    "ShulkerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
